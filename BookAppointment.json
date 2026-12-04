@@ -2,6 +2,12 @@
   "chatbot_name": "MedicalAppointmentBot",
   "intent": {
     "name": "BookAppointment",
-    "description": "Intent for scheduling medical appointments"
+    "description": "Intent for scheduling medical appointments",
+    "sample_utterances": [
+      "I need to book a doctor's appointment",
+      "Can I schedule a medical checkup for tomorrow?",
+      "I would like to make an appointment with a doctor",
+      "Book a clinic visit for me please"
+    ]
   }
 }
