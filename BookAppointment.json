@@ -1,0 +1,7 @@
+{
+  "chatbot_name": "MedicalAppointmentBot",
+  "intent": {
+    "name": "BookAppointment",
+    "description": "Intent for scheduling medical appointments"
+  }
+}
